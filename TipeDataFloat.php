@@ -1,0 +1,10 @@
+<?php
+
+echo "Floating Point : ";
+var_dump(1.234);
+echo "Floating Point dengan E nation Plus (1.2 x 1000) : ";
+var_dump(1.2e3);
+echo "Floating Point dengan nation Minu (7 x 0.001) : ";
+var_dump(7e-3);
+echo "Underscore fi Floating Point : ";
+var_dump(1_234.567);
